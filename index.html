@@ -4,10 +4,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#09090b">
+<meta name="theme-color" content="#09090c">
 
-<title>رضا عزیزپور | Reza Azizpour</title>
-<meta name="description" content="صفحه رسمی راه‌های ارتباطی رضا عزیزپور">
+<title>Reza Azizpour | Official Links</title>
+<meta name="description" content="راه‌های ارتباطی رضا عزیزپور">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
 * {
@@ -16,60 +20,97 @@
   box-sizing: border-box;
 }
 
+:root {
+  --bg: #09090c;
+  --card: rgba(255,255,255,.045);
+  --border: rgba(255,255,255,.10);
+  --muted: #85858f;
+  --silver: #dedee5;
+}
+
 body {
   min-height: 100vh;
   background:
-    radial-gradient(ellipse at 50% 0%, #27272f 0%, transparent 55%),
-    #09090b;
-  color: #f5f5f5;
-  font-family: Tahoma, Arial, sans-serif;
+    radial-gradient(ellipse at 50% 0%, #33333e 0%, transparent 48%),
+    radial-gradient(ellipse at 0% 75%, #171720 0%, transparent 45%),
+    var(--bg);
+  color: #fff;
+  font-family: 'Vazirmatn', Tahoma, sans-serif;
   display: flex;
   justify-content: center;
-  padding: 65px 20px 30px;
+  padding: 65px 20px 35px;
+  overflow-x: hidden;
 }
 
 .container {
   width: 100%;
-  max-width: 470px;
-  text-align: center;
+  max-width: 440px;
 }
 
+/* Profile */
+
 .profile {
-  margin-bottom: 38px;
+  text-align: center;
+  margin-bottom: 42px;
 }
 
 .avatar {
-  width: 105px;
-  height: 105px;
-  margin: 0 auto 20px;
-  border: 1px solid #777;
+  width: 112px;
+  height: 112px;
   border-radius: 50%;
-  background: linear-gradient(145deg, #34343c, #111114);
+  margin: 0 auto 23px;
   display: grid;
   place-items: center;
-  font-size: 38px;
-  font-weight: bold;
-  color: #ddd;
-  box-shadow: 0 0 35px #ffffff12;
+  background: linear-gradient(145deg,#41414c,#111116);
+  border: 1px solid #777783;
+  box-shadow: 0 0 50px #ffffff12;
+  color: #fff;
+  font-size: 43px;
+  font-weight: 700;
+  direction: ltr;
 }
 
-h1 {
-  font-size: 27px;
-  letter-spacing: 1px;
-  margin-bottom: 10px;
+.name {
+  font-size: 29px;
+  font-weight: 800;
+  letter-spacing: -.7px;
+  background: linear-gradient(110deg,#fff,#b7b7c3,#f5f5f5);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 8px;
 }
 
-.subtitle {
-  color: #92929d;
-  font-size: 13px;
-  line-height: 2;
+.english {
+  direction: ltr;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 4px;
+  color: #92929e;
+  font-weight: 400;
 }
 
-.line {
-  width: 55px;
-  height: 2px;
-  background: #777;
-  margin: 22px auto;
+.description {
+  font-size: 12px;
+  color: #777782;
+  margin-top: 17px;
+}
+
+.divider {
+  height: 1px;
+  width: 65px;
+  margin: 24px auto 0;
+  background: linear-gradient(90deg,transparent,#aaa,transparent);
+}
+
+/* Links */
+
+.section-title {
+  font-size: 11px;
+  color: #777782;
+  letter-spacing: 2px;
+  margin-bottom: 16px;
+  text-align: right;
 }
 
 .links {
@@ -81,74 +122,110 @@ h1 {
 .link {
   display: flex;
   align-items: center;
-  gap: 15px;
-  padding: 16px 19px;
-  border: 1px solid #ffffff16;
-  border-radius: 15px;
-  background: #ffffff08;
+  gap: 16px;
+  padding: 14px 17px;
+  border: 1px solid var(--border);
+  border-radius: 17px;
+  background: var(--card);
   text-decoration: none;
   color: white;
-  transition: .25s ease;
-  backdrop-filter: blur(12px);
+  transition: all .3s ease;
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
 }
 
 .link:hover {
-  background: #ffffff15;
-  border-color: #888;
-  transform: translateY(-3px);
+  transform: translateY(-4px);
+  border-color: #888895;
+  background: rgba(255,255,255,.09);
+  box-shadow: 0 10px 30px #00000035;
 }
 
 .icon {
-  width: 43px;
-  height: 43px;
-  border-radius: 12px;
-  background: #ffffff10;
+  width: 47px;
+  height: 47px;
+  flex-shrink: 0;
+  border-radius: 14px;
   display: grid;
   place-items: center;
-  font-size: 17px;
-  font-weight: bold;
-  direction: ltr;
+  background: rgba(255,255,255,.07);
 }
+
+.icon svg {
+  width: 25px;
+  height: 25px;
+  fill: currentColor;
+}
+
+.telegram { color: #38a9e0; }
+.instagram { color: #e879ae; }
+.whatsapp { color: #38d77b; }
+.github { color: #eeeeee; }
+.bale { color: #53a8f5; }
 
 .info {
-  text-align: right;
   flex: 1;
+  text-align: right;
 }
 
-.name {
-  font-size: 15px;
-  font-weight: bold;
+.platform {
   direction: ltr;
   text-align: right;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: .3px;
 }
 
 .detail {
   font-size: 11px;
-  color: #888894;
+  color: var(--muted);
   margin-top: 5px;
 }
 
 .arrow {
-  color: #777;
+  color: #777783;
   font-size: 19px;
+  direction: ltr;
+  transition: .3s;
 }
+
+.link:hover .arrow {
+  color: #fff;
+  transform: translate(-3px,-3px);
+}
+
+/* Footer */
 
 .footer {
-  margin-top: 38px;
-  color: #62626b;
+  text-align: center;
+  margin-top: 43px;
+  color: #62626e;
   font-size: 11px;
-  line-height: 2;
+  line-height: 2.3;
 }
 
-@media (max-width: 400px) {
+.footer span {
+  color: #aaaab5;
+}
+
+/* Mobile */
+
+@media(max-width:480px) {
   body {
-    padding: 45px 16px 25px;
+    padding: 50px 19px 30px;
   }
 
-  h1 {
-    font-size: 23px;
+  .name {
+    font-size: 26px;
+  }
+
+  .avatar {
+    width: 100px;
+    height: 100px;
   }
 }
+
 </style>
 </head>
 
@@ -160,89 +237,120 @@ h1 {
 
     <div class="avatar">R</div>
 
-    <h1>رضا عزیزپور</h1>
+    <h1 class="name">رضا عزیزپور</h1>
 
-    <p class="subtitle">
-      REZA AZIZPOUR<br>
-      PERSONAL LINKS
+    <div class="english">REZA AZIZPOUR</div>
+
+    <p class="description">
+      Personal Space · Social Connections
     </p>
 
-    <div class="line"></div>
+    <div class="divider"></div>
 
   </header>
 
-  <section class="links">
+  <section>
 
-    <!-- Telegram -->
-    <a class="link"
-       href="https://t.me/YOUR_USERNAME"
-       target="_blank"
-       rel="noopener">
-      <div class="icon">TG</div>
-      <div class="info">
-        <div class="name">Telegram</div>
-        <div class="detail">تلگرام</div>
-      </div>
-      <span class="arrow">↗</span>
-    </a>
+    <div class="section-title">راه‌های ارتباطی</div>
 
-    <!-- Instagram -->
-    <a class="link"
-       href="https://instagram.com/YOUR_USERNAME"
-       target="_blank"
-       rel="noopener">
-      <div class="icon">IG</div>
-      <div class="info">
-        <div class="name">Instagram</div>
-        <div class="detail">اینستاگرام</div>
-      </div>
-      <span class="arrow">↗</span>
-    </a>
+    <div class="links">
 
-    <!-- WhatsApp -->
-    <a class="link"
-       href="https://wa.me/YOUR_NUMBER"
-       target="_blank"
-       rel="noopener">
-      <div class="icon">WA</div>
-      <div class="info">
-        <div class="name">WhatsApp</div>
-        <div class="detail">واتساپ</div>
-      </div>
-      <span class="arrow">↗</span>
-    </a>
+      <!-- Telegram -->
+      <a class="link" href="https://t.me/YOUR_USERNAME"
+         target="_blank" rel="noopener">
 
-    <!-- GitHub -->
-    <a class="link"
-       href="https://github.com/Rezaazizpour"
-       target="_blank"
-       rel="noopener">
-      <div class="icon">GH</div>
-      <div class="info">
-        <div class="name">GitHub</div>
-        <div class="detail">گیت‌هاب</div>
-      </div>
-      <span class="arrow">↗</span>
-    </a>
+        <div class="icon telegram">
+          <svg viewBox="0 0 24 24">
+            <path d="M21.8 3.2 18.5 20c-.25 1.18-.92 1.47-1.86.92l-5.15-3.8-2.49 2.4c-.28.28-.52.52-1.06.52l.37-5.25 9.55-8.63c.42-.37-.09-.58-.65-.21L5.4 13.35.3 11.75c-1.1-.34-1.12-1.1.23-1.62L20.5 2.5c.91-.34 1.7.22 1.3.7z"/>
+          </svg>
+        </div>
 
-    <!-- Bale -->
-    <a class="link"
-       href="https://ble.ir/YOUR_USERNAME"
-       target="_blank"
-       rel="noopener">
-      <div class="icon">BL</div>
-      <div class="info">
-        <div class="name">Bale</div>
-        <div class="detail">پیام‌رسان بله</div>
-      </div>
-      <span class="arrow">↗</span>
-    </a>
+        <div class="info">
+          <div class="platform">Telegram</div>
+          <div class="detail">پیام‌رسان تلگرام</div>
+        </div>
 
+        <span class="arrow">↗</span>
+      </a>
+
+      <!-- Instagram -->
+      <a class="link" href="https://instagram.com/YOUR_USERNAME"
+         target="_blank" rel="noopener">
+
+        <div class="icon instagram">
+          <svg viewBox="0 0 24 24">
+            <path d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zm0 2h10c1.66 0 3 1.34 3 3v10c0 1.66-1.34 3-3 3H7c-1.66 0-3-1.34-3-3V7c0-1.66 1.34-3 3-3zm5 3a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 2a3 3 0 1 1 0 6 3 3 0 0 1 0-6zm5.5-3a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/>
+          </svg>
+        </div>
+
+        <div class="info">
+          <div class="platform">Instagram</div>
+          <div class="detail">صفحه اینستاگرام</div>
+        </div>
+
+        <span class="arrow">↗</span>
+      </a>
+
+      <!-- WhatsApp -->
+      <a class="link" href="https://wa.me/YOUR_NUMBER"
+         target="_blank" rel="noopener">
+
+        <div class="icon whatsapp">
+          <svg viewBox="0 0 24 24">
+            <path d="M12.04 2a9.9 9.9 0 0 0-8.52 14.94L2 22l5.2-1.36A9.95 9.95 0 1 0 12.04 2zm0 18.1a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.08.81.82-3-.2-.31A8.12 8.12 0 1 1 12.04 20.1zm4.45-6.08c-.24-.12-1.44-.71-1.66-.79-.22-.08-.38-.12-.54.12-.16.24-.62.79-.76.95-.14.16-.28.18-.52.06-.24-.12-1.02-.38-1.95-1.21-.72-.64-1.2-1.44-1.34-1.68-.14-.24-.02-.37.1-.49.1-.1.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.3-.74-1.78-.2-.46-.4-.4-.54-.41h-.46c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2s.86 2.3.98 2.46c.12.16 1.69 2.58 4.1 3.62.57.25 1.02.4 1.37.51.57.18 1.09.15 1.5.09.46-.07 1.44-.59 1.64-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28z"/>
+          </svg>
+        </div>
+
+        <div class="info">
+          <div class="platform">WhatsApp</div>
+          <div class="detail">ارتباط در واتساپ</div>
+        </div>
+
+        <span class="arrow">↗</span>
+      </a>
+
+      <!-- GitHub -->
+      <a class="link" href="https://github.com/Rezaazizpour"
+         target="_blank" rel="noopener">
+
+        <div class="icon github">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 .8A11.2 11.2 0 0 0 8.46 22.6c.56.1.77-.24.77-.54v-2.1c-3.15.69-3.82-1.34-3.82-1.34-.51-1.31-1.25-1.66-1.25-1.66-1.03-.7.08-.69.08-.69 1.14.08 1.74 1.17 1.74 1.17 1.02 1.74 2.68 1.24 3.34.95.1-.74.4-1.24.73-1.52-2.52-.29-5.17-1.26-5.17-5.62 0-1.24.44-2.25 1.17-3.04-.12-.29-.51-1.45.11-3.01 0 0 .96-.31 3.08 1.16a10.7 10.7 0 0 1 5.61 0c2.12-1.47 3.08-1.16 3.08-1.16.62 1.56.23 2.72.11 3.01.73.79 1.17 1.8 1.17 3.04 0 4.37-2.65 5.33-5.18 5.61.41.36.77 1.04.77 2.1v3.1c0 .3.2.65.78.54A11.2 11.2 0 0 0 12 .8z"/>
+          </svg>
+        </div>
+
+        <div class="info">
+          <div class="platform">GitHub</div>
+          <div class="detail">پروژه‌ها و فعالیت‌های برنامه‌نویسی</div>
+        </div>
+
+        <span class="arrow">↗</span>
+      </a>
+
+      <!-- Bale -->
+      <a class="link" href="https://ble.ir/YOUR_USERNAME"
+         target="_blank" rel="noopener">
+
+        <div class="icon bale">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 2.5c-5.25 0-9.5 3.8-9.5 8.5 0 2.12.91 4.05 2.42 5.53L4 21l5.2-2.1c.9.38 1.83.6 2.8.6 5.25 0 9.5-3.8 9.5-8.5s-4.25-8.5-9.5-8.5zm-3.7 5h7.4c1.08 0 1.95.87 1.95 1.95v5.1c0 1.08-.87 1.95-1.95 1.95H8.3a1.95 1.95 0 0 1-1.95-1.95v-5.1c0-1.08.87-1.95 1.95-1.95z"/>
+          </svg>
+        </div>
+
+        <div class="info">
+          <div class="platform">Bale</div>
+          <div class="detail">پیام‌رسان بله</div>
+        </div>
+
+        <span class="arrow">↗</span>
+      </a>
+
+    </div>
   </section>
 
   <footer class="footer">
-    © 2026 Reza Azizpour<br>
-    All Rights Reserved
+    <span>REZA AZIZPOUR</span><br>
+    © 2026 · All Rights Reserved
   </footer>
 
 </main>
